@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Verificação de Usuário e Senha</title>
+  <style>
+    body { font-family: Arial; margin: 30px; }
+    input { margin: 5px 0; padding: 5px; width: 200px; display: block; }
+    button { padding: 6px 12px; margin-top: 10px; }
+    #erro { color: red; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Login do Sistema</h1>
+  <label>Usuário:</label>
+  <input type="text" id="usuario" placeholder="Digite seu nome">
+  
+  <label>Senha:</label>
+  <input type="password" id="senha" placeholder="Digite seu sobrenome + 123">
+  
+  <button onclick="verificarLogin()">Entrar</button>
+  
+  <p id="erro"></p>
+  
+  <script>
+    function verificarLogin() {
+      const usuario = document.getElementById("usuario").value;
+      const senha = document.getElementById("senha").value;
+
+      // Definições (troque pelo seu nome real)
+      const usuarioCorreto = "Nicolas";
+      const senhaCorreta = "Angeli123";
+
+      if (usuario === usuarioCorreto && senha === senhaCorreta) {
+        window.location.href = "https://www.google.com"; // redireciona se correto
+      } else {
+        document.getElementById("erro").innerHTML = "Usuário ou senha incorretos!";
+      }
+    }
+  </script>
+</body>
+</html>
